@@ -1,0 +1,1678 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Philip Wisdom Bwehmasi - Multi-skilled professional in Graphic Design, Tech Support, UI/UX, and Digital Solutions in Plateau, Nigeria">
+    <meta name="keywords" content="Graphic Design, Tech Support, UI/UX, Copytyping, Digital Services, Plateau Nigeria">
+    <meta name="author" content="Philip Wisdom Bwehmasi">
+    
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="Philip Wisdom Bwehmasi | Multi-Skilled Tech Professional">
+    <meta property="og:description" content="Expert in Graphic Design, Tech Support, UI/UX & Digital Solutions">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="https://via.placeholder.com/1200x630/1e3a8a/ffffff?text=Philip+Wisdom+Bwehmasi">
+    
+    <title>Philip Wisdom Bwehmasi | Portfolio</title>
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Inter', sans-serif;
+            overflow-x: hidden;
+        }
+        
+        h1, h2, h3, h4, h5, h6 {
+            font-family: 'Poppins', sans-serif;
+        }
+        
+        /* Smooth Scroll */
+        html {
+            scroll-behavior: smooth;
+        }
+        
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar {
+            width: 10px;
+        }
+        
+        ::-webkit-scrollbar-track {
+            background: #f1f1f1;
+        }
+        
+        ::-webkit-scrollbar-thumb {
+            background: #1e3a8a;
+            border-radius: 5px;
+        }
+        
+        ::-webkit-scrollbar-thumb:hover {
+            background: #1e40af;
+        }
+        
+        /* Animations */
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+            }
+            to {
+                opacity: 1;
+            }
+        }
+        
+        @keyframes slideInLeft {
+            from {
+                opacity: 0;
+                transform: translateX(-50px);
+            }
+            to {
+                opacity: 1;
+                transform: translateX(0);
+            }
+        }
+        
+        @keyframes slideInRight {
+            from {
+                opacity: 0;
+                transform: translateX(50px);
+            }
+            to {
+                opacity: 1;
+                transform: translateX(0);
+            }
+        }
+        
+        @keyframes pulse {
+            0%, 100% {
+                transform: scale(1);
+            }
+            50% {
+                transform: scale(1.05);
+            }
+        }
+        
+        .animate-fadeInUp {
+            animation: fadeInUp 0.8s ease-out forwards;
+        }
+        
+        .animate-fadeIn {
+            animation: fadeIn 1s ease-out forwards;
+        }
+        
+        .animate-slideInLeft {
+            animation: slideInLeft 0.8s ease-out forwards;
+        }
+        
+        .animate-slideInRight {
+            animation: slideInRight 0.8s ease-out forwards;
+        }
+        
+        /* Gradient Text */
+        .gradient-text {
+            background: linear-gradient(135deg, #1e3a8a, #3b82f6);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        
+        /* Card Hover Effect */
+        .hover-lift {
+            transition: all 0.3s ease;
+        }
+        
+        .hover-lift:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+        }
+        
+        /* Button Animations */
+        .btn-primary {
+            transition: all 0.3s ease;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .btn-primary:before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: rgba(255, 255, 255, 0.2);
+            transition: left 0.5s ease;
+        }
+        
+        .btn-primary:hover:before {
+            left: 100%;
+        }
+        
+        /* Skill Bar Animation */
+        .skill-bar {
+            height: 8px;
+            background: #e5e7eb;
+            border-radius: 10px;
+            overflow: hidden;
+        }
+        
+        .skill-progress {
+            height: 100%;
+            background: linear-gradient(90deg, #1e3a8a, #3b82f6);
+            border-radius: 10px;
+            transition: width 1.5s ease;
+        }
+        
+        /* Mobile Menu */
+        .mobile-menu {
+            transform: translateX(100%);
+            transition: transform 0.3s ease;
+        }
+        
+        .mobile-menu.active {
+            transform: translateX(0);
+        }
+        
+        /* Loading Spinner */
+        .spinner {
+            border: 3px solid #f3f4f6;
+            border-top: 3px solid #1e3a8a;
+            border-radius: 50%;
+            width: 40px;
+            height: 40px;
+            animation: spin 1s linear infinite;
+        }
+        
+        @keyframes spin {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+        
+        /* Portfolio Filter Active State */
+        .filter-btn.active {
+            background: #1e3a8a;
+            color: white;
+        }
+        
+        /* Image Lazy Load */
+        img[loading="lazy"] {
+            opacity: 0;
+            transition: opacity 0.3s;
+        }
+        
+        img[loading="lazy"].loaded {
+            opacity: 1;
+        }
+        
+        /* Admin Dashboard Styles */
+        .admin-sidebar {
+            transition: transform 0.3s ease;
+        }
+        
+        @media (max-width: 768px) {
+            .admin-sidebar {
+                transform: translateX(-100%);
+            }
+            
+            .admin-sidebar.active {
+                transform: translateX(0);
+            }
+        }
+        
+        /* Table Styles */
+        table {
+            border-collapse: separate;
+            border-spacing: 0;
+        }
+        
+        table th {
+            background: #1e3a8a;
+            color: white;
+            font-weight: 600;
+            text-transform: uppercase;
+            font-size: 0.75rem;
+            letter-spacing: 0.05em;
+        }
+        
+        table tbody tr {
+            transition: background 0.2s ease;
+        }
+        
+        table tbody tr:hover {
+            background: #f3f4f6;
+        }
+        
+        /* Custom Checkbox */
+        .custom-checkbox {
+            appearance: none;
+            width: 20px;
+            height: 20px;
+            border: 2px solid #d1d5db;
+            border-radius: 4px;
+            cursor: pointer;
+            position: relative;
+        }
+        
+        .custom-checkbox:checked {
+            background: #1e3a8a;
+            border-color: #1e3a8a;
+        }
+        
+        .custom-checkbox:checked::after {
+            content: '✓';
+            position: absolute;
+            color: white;
+            font-size: 14px;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+        }
+        
+        /* Toast Notification */
+        .toast {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            background: white;
+            padding: 16px 24px;
+            border-radius: 8px;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            transform: translateX(400px);
+            transition: transform 0.3s ease;
+            z-index: 10000;
+        }
+        
+        .toast.show {
+            transform: translateX(0);
+        }
+        
+        .toast.success {
+            border-left: 4px solid #10b981;
+        }
+        
+        .toast.error {
+            border-left: 4px solid #ef4444;
+        }
+        
+        .toast.info {
+            border-left: 4px solid #3b82f6;
+        }
+    </style>
+</head>
+<body class="bg-gray-50">
+    
+    <!-- Navigation -->
+    <nav class="bg-white shadow-md fixed w-full top-0 z-50">
+        <div class="container mx-auto px-4 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <!-- Logo -->
+                <div class="flex-shrink-0">
+                    <a href="#home" class="text-2xl font-bold gradient-text">PWB</a>
+                </div>
+                
+                <!-- Desktop Menu -->
+                <div class="hidden md:flex space-x-8">
+                    <a href="#home" class="nav-link text-gray-700 hover:text-blue-900 font-medium transition">Home</a>
+                    <a href="#about" class="nav-link text-gray-700 hover:text-blue-900 font-medium transition">About</a>
+                    <a href="#portfolio" class="nav-link text-gray-700 hover:text-blue-900 font-medium transition">Portfolio</a>
+                    <a href="#services" class="nav-link text-gray-700 hover:text-blue-900 font-medium transition">Services</a>
+                    <a href="#testimonials" class="nav-link text-gray-700 hover:text-blue-900 font-medium transition">Testimonials</a>
+                    <a href="#contact" class="nav-link text-gray-700 hover:text-blue-900 font-medium transition">Contact</a>
+                </div>
+                
+                <!-- CTA Button -->
+                <div class="hidden md:block">
+                    <a href="#contact" class="bg-blue-900 text-white px-6 py-2 rounded-lg hover:bg-blue-800 transition btn-primary">
+                        Hire Me
+                    </a>
+                </div>
+                
+                <!-- Mobile Menu Button -->
+                <button id="mobileMenuBtn" class="md:hidden text-gray-700 focus:outline-none">
+                    <i class="fas fa-bars text-2xl"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+    
+    <!-- Mobile Menu -->
+    <div id="mobileMenu" class="mobile-menu fixed top-0 right-0 w-64 h-full bg-white shadow-2xl z-50 md:hidden">
+        <div class="p-6">
+            <button id="closeMobileMenu" class="absolute top-4 right-4 text-gray-700 text-2xl">
+                <i class="fas fa-times"></i>
+            </button>
+            <div class="mt-12 flex flex-col space-y-6">
+                <a href="#home" class="mobile-nav-link text-gray-700 hover:text-blue-900 font-medium text-lg">Home</a>
+                <a href="#about" class="mobile-nav-link text-gray-700 hover:text-blue-900 font-medium text-lg">About</a>
+                <a href="#portfolio" class="mobile-nav-link text-gray-700 hover:text-blue-900 font-medium text-lg">Portfolio</a>
+                <a href="#services" class="mobile-nav-link text-gray-700 hover:text-blue-900 font-medium text-lg">Services</a>
+                <a href="#testimonials" class="mobile-nav-link text-gray-700 hover:text-blue-900 font-medium text-lg">Testimonials</a>
+                <a href="#contact" class="mobile-nav-link text-gray-700 hover:text-blue-900 font-medium text-lg">Contact</a>
+                <a href="#contact" class="bg-blue-900 text-white px-6 py-3 rounded-lg text-center hover:bg-blue-800 transition">
+                    Hire Me
+                </a>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Hero Section -->
+    <section id="home" class="pt-16 min-h-screen flex items-center bg-gradient-to-br from-blue-50 to-white">
+        <div class="container mx-auto px-4 lg:px-8 py-20">
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div class="animate-slideInLeft">
+                    <h1 class="text-5xl lg:text-6xl font-bold text-gray-900 mb-4">
+                        Hi, I'm <span class="gradient-text">Philip Wisdom</span>
+                    </h1>
+                    <p class="text-xl lg:text-2xl text-gray-600 mb-6">
+                        Multi-Skilled Tech Professional
+                    </p>
+                    <p class="text-gray-600 mb-8 leading-relaxed">
+                        Expert in Graphic Design, Tech Support, UI/UX Design, Copytyping, and comprehensive digital solutions. 
+                        Transforming ideas into reality with creativity and technical excellence.
+                    </p>
+                    <div class="flex flex-wrap gap-4">
+                        <a href="#portfolio" class="bg-blue-900 text-white px-8 py-3 rounded-lg hover:bg-blue-800 transition btn-primary font-semibold">
+                            View My Work
+                        </a>
+                        <a href="#contact" class="border-2 border-blue-900 text-blue-900 px-8 py-3 rounded-lg hover:bg-blue-900 hover:text-white transition font-semibold">
+                            Hire Me
+                        </a>
+                    </div>
+                    <div class="flex gap-4 mt-8">
+                        <a href="https://wa.me/2349161654523" target="_blank" class="text-gray-600 hover:text-blue-900 transition">
+                            <i class="fab fa-whatsapp text-3xl"></i>
+                        </a>
+                        <a href="mailto:philipwisdombwehmasi1@gmail.com" class="text-gray-600 hover:text-blue-900 transition">
+                            <i class="fas fa-envelope text-3xl"></i>
+                        </a>
+                        <a href="#" class="text-gray-600 hover:text-blue-900 transition">
+                            <i class="fab fa-linkedin text-3xl"></i>
+                        </a>
+                        <a href="#" class="text-gray-600 hover:text-blue-900 transition">
+                            <i class="fab fa-github text-3xl"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="animate-slideInRight">
+                    <div class="relative">
+                        <div class="w-full h-96 bg-gradient-to-br from-blue-900 to-blue-600 rounded-2xl shadow-2xl flex items-center justify-center">
+                            <i class="fas fa-user-tie text-white text-9xl"></i>
+                        </div>
+                        <div class="absolute -bottom-6 -right-6 bg-white p-6 rounded-xl shadow-xl">
+                            <p class="text-3xl font-bold text-blue-900">5+</p>
+                            <p class="text-gray-600">Years Experience</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- About Section -->
+    <section id="about" class="py-20 bg-white">
+        <div class="container mx-auto px-4 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl lg:text-5xl font-bold text-gray-900 mb-4">About Me</h2>
+                <div class="w-24 h-1 bg-blue-900 mx-auto"></div>
+            </div>
+            
+            <div class="grid md:grid-cols-2 gap-12 items-center mb-16">
+                <div>
+                    <h3 class="text-3xl font-bold text-gray-900 mb-6">Philip Wisdom Bwehmasi</h3>
+                    <p class="text-gray-600 mb-4 leading-relaxed">
+                        I am a passionate multi-skilled professional based in Plateau, Nigeria, with extensive expertise in graphic design, 
+                        tech support, UI/UX design, and comprehensive digital solutions.
+                    </p>
+                    <p class="text-gray-600 mb-4 leading-relaxed">
+                        With over 5 years of experience, I've helped businesses and individuals bring their visions to life through 
+                        innovative design, reliable tech support, and cutting-edge digital strategies.
+                    </p>
+                    <p class="text-gray-600 mb-6 leading-relaxed">
+                        My approach combines creativity with technical precision, ensuring every project not only looks great but 
+                        functions flawlessly.
+                    </p>
+                    <a href="#" class="bg-blue-900 text-white px-8 py-3 rounded-lg hover:bg-blue-800 transition btn-primary inline-flex items-center gap-2">
+                        <i class="fas fa-download"></i>
+                        Download CV
+                    </a>
+                </div>
+                <div>
+                    <div class="bg-gray-50 p-8 rounded-2xl shadow-lg">
+                        <h4 class="text-2xl font-bold text-gray-900 mb-6">Skills & Expertise</h4>
+                        
+                        <div class="space-y-6">
+                            <div>
+                                <div class="flex justify-between mb-2">
+                                    <span class="font-semibold text-gray-700">Graphic Design</span>
+                                    <span class="text-blue-900 font-semibold">95%</span>
+                                </div>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" data-progress="95"></div>
+                                </div>
+                            </div>
+                            
+                            <div>
+                                <div class="flex justify-between mb-2">
+                                    <span class="font-semibold text-gray-700">UI/UX Design</span>
+                                    <span class="text-blue-900 font-semibold">90%</span>
+                                </div>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" data-progress="90"></div>
+                                </div>
+                            </div>
+                            
+                            <div>
+                                <div class="flex justify-between mb-2">
+                                    <span class="font-semibold text-gray-700">Tech Support</span>
+                                    <span class="text-blue-900 font-semibold">92%</span>
+                                </div>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" data-progress="92"></div>
+                                </div>
+                            </div>
+                            
+                            <div>
+                                <div class="flex justify-between mb-2">
+                                    <span class="font-semibold text-gray-700">Digital Solutions</span>
+                                    <span class="text-blue-900 font-semibold">88%</span>
+                                </div>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" data-progress="88"></div>
+                                </div>
+                            </div>
+                            
+                            <div>
+                                <div class="flex justify-between mb-2">
+                                    <span class="font-semibold text-gray-700">Copytyping</span>
+                                    <span class="text-blue-900 font-semibold">97%</span>
+                                </div>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" data-progress="97"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Tools & Software -->
+            <div class="text-center mb-8">
+                <h3 class="text-3xl font-bold text-gray-900 mb-4">Tools & Software</h3>
+            </div>
+            <div class="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-6 gap-6">
+                <div class="bg-white p-6 rounded-xl shadow-lg hover-lift text-center">
+                    <i class="fab fa-adobe text-5xl text-red-600 mb-3"></i>
+                    <p class="font-semibold text-gray-700">Adobe Suite</p>
+                </div>
+                <div class="bg-white p-6 rounded-xl shadow-lg hover-lift text-center">
+                    <i class="fab fa-figma text-5xl text-purple-600 mb-3"></i>
+                    <p class="font-semibold text-gray-700">Figma</p>
+                </div>
+                <div class="bg-white p-6 rounded-xl shadow-lg hover-lift text-center">
+                    <i class="fab fa-sketch text-5xl text-orange-600 mb-3"></i>
+                    <p class="font-semibold text-gray-700">Sketch</p>
+                </div>
+                <div class="bg-white p-6 rounded-xl shadow-lg hover-lift text-center">
+                    <i class="fas fa-laptop-code text-5xl text-blue-600 mb-3"></i>
+                    <p class="font-semibold text-gray-700">VS Code</p>
+                </div>
+                <div class="bg-white p-6 rounded-xl shadow-lg hover-lift text-center">
+                    <i class="fab fa-windows text-5xl text-blue-500 mb-3"></i>
+                    <p class="font-semibold text-gray-700">Windows</p>
+                </div>
+                <div class="bg-white p-6 rounded-xl shadow-lg hover-lift text-center">
+                    <i class="fas fa-tools text-5xl text-gray-700 mb-3"></i>
+                    <p class="font-semibold text-gray-700">Tech Tools</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="py-20 bg-gray-50">
+        <div class="container mx-auto px-4 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl lg:text-5xl font-bold text-gray-900 mb-4">My Portfolio</h2>
+                <div class="w-24 h-1 bg-blue-900 mx-auto mb-6"></div>
+                <p class="text-gray-600 max-w-2xl mx-auto">
+                    Explore my latest projects and creative work across various domains
+                </p>
+            </div>
+            
+            <!-- Filter Buttons -->
+            <div class="flex flex-wrap justify-center gap-4 mb-12">
+                <button class="filter-btn active px-6 py-2 rounded-lg font-semibold transition bg-blue-900 text-white" data-filter="all">
+                    All Projects
+                </button>
+                <button class="filter-btn px-6 py-2 rounded-lg font-semibold transition bg-white hover:bg-gray-100" data-filter="graphics">
+                    Graphics
+                </button>
+                <button class="filter-btn px-6 py-2 rounded-lg font-semibold transition bg-white hover:bg-gray-100" data-filter="uiux">
+                    UI/UX
+                </button>
+                <button class="filter-btn px-6 py-2 rounded-lg font-semibold transition bg-white hover:bg-gray-100" data-filter="tech">
+                    Tech Work
+                </button>
+                <button class="filter-btn px-6 py-2 rounded-lg font-semibold transition bg-white hover:bg-gray-100" data-filter="other">
+                    Other
+                </button>
+            </div>
+            
+            <!-- Portfolio Grid -->
+            <div id="portfolioGrid" class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Project 1 -->
+                <div class="portfolio-item bg-white rounded-xl shadow-lg overflow-hidden hover-lift cursor-pointer" data-category="graphics">
+                    <div class="h-64 bg-gradient-to-br from-purple-400 to-pink-500 flex items-center justify-center">
+                        <i class="fas fa-palette text-white text-6xl"></i>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-gray-900 mb-2">Brand Identity Design</h3>
+                        <p class="text-gray-600 mb-4">Complete branding package including logo, colors, and guidelines</p>
+                        <div class="flex gap-2 flex-wrap">
+                            <span class="bg-blue-100 text-blue-900 px-3 py-1 rounded-full text-sm font-semibold">Graphics</span>
+                            <span class="bg-purple-100 text-purple-900 px-3 py-1 rounded-full text-sm font-semibold">Branding</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Project 2 -->
+                <div class="portfolio-item bg-white rounded-xl shadow-lg overflow-hidden hover-lift cursor-pointer" data-category="uiux">
+                    <div class="h-64 bg-gradient-to-br from-blue-400 to-cyan-500 flex items-center justify-center">
+                        <i class="fas fa-mobile-alt text-white text-6xl"></i>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-gray-900 mb-2">Mobile App UI Design</h3>
+                        <p class="text-gray-600 mb-4">Modern and intuitive mobile application interface</p>
+                        <div class="flex gap-2 flex-wrap">
+                            <span class="bg-blue-100 text-blue-900 px-3 py-1 rounded-full text-sm font-semibold">UI/UX</span>
+                            <span class="bg-green-100 text-green-900 px-3 py-1 rounded-full text-sm font-semibold">Mobile</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Project 3 -->
+                <div class="portfolio-item bg-white rounded-xl shadow-lg overflow-hidden hover-lift cursor-pointer" data-category="tech">
+                    <div class="h-64 bg-gradient-to-br from-green-400 to-emerald-500 flex items-center justify-center">
+                        <i class="fas fa-laptop text-white text-6xl"></i>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-gray-900 mb-2">System Optimization</h3>
+                        <p class="text-gray-600 mb-4">Complete tech support and system enhancement</p>
+                        <div class="flex gap-2 flex-wrap">
+                            <span class="bg-blue-100 text-blue-900 px-3 py-1 rounded-full text-sm font-semibold">Tech Support</span>
+                            <span class="bg-yellow-100 text-yellow-900 px-3 py-1 rounded-full text-sm font-semibold">Optimization</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Project 4 -->
+                <div class="portfolio-item bg-white rounded-xl shadow-lg overflow-hidden hover-lift cursor-pointer" data-category="graphics">
+                    <div class="h-64 bg-gradient-to-br from-red-400 to-orange-500 flex items-center justify-center">
+                        <i class="fas fa-image text-white text-6xl"></i>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-gray-900 mb-2">Social Media Graphics</h3>
+                        <p class="text-gray-600 mb-4">Eye-catching social media content design</p>
+                        <div class="flex gap-2 flex-wrap">
+                            <span class="bg-blue-100 text-blue-900 px-3 py-1 rounded-full text-sm font-semibold">Graphics</span>
+                            <span class="bg-pink-100 text-pink-900 px-3 py-1 rounded-full text-sm font-semibold">Social Media</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Project 5 -->
+                <div class="portfolio-item bg-white rounded-xl shadow-lg overflow-hidden hover-lift cursor-pointer" data-category="uiux">
+                    <div class="h-64 bg-gradient-to-br from-indigo-400 to-purple-500 flex items-center justify-center">
+                        <i class="fas fa-desktop text-white text-6xl"></i>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-gray-900 mb-2">Dashboard Design</h3>
+                        <p class="text-gray-600 mb-4">Clean and functional admin dashboard interface</p>
+                        <div class="flex gap-2 flex-wrap">
+                            <span class="bg-blue-100 text-blue-900 px-3 py-1 rounded-full text-sm font-semibold">UI/UX</span>
+                            <span class="bg-indigo-100 text-indigo-900 px-3 py-1 rounded-full text-sm font-semibold">Dashboard</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Project 6 -->
+                <div class="portfolio-item bg-white rounded-xl shadow-lg overflow-hidden hover-lift cursor-pointer" data-category="other">
+                    <div class="h-64 bg-gradient-to-br from-yellow-400 to-orange-500 flex items-center justify-center">
+                        <i class="fas fa-keyboard text-white text-6xl"></i>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-gray-900 mb-2">Document Typing Services</h3>
+                        <p class="text-gray-600 mb-4">Professional copytyping and document formatting</p>
+                        <div class="flex gap-2 flex-wrap">
+                            <span class="bg-blue-100 text-blue-900 px-3 py-1 rounded-full text-sm font-semibold">Copytyping</span>
+                            <span class="bg-orange-100 text-orange-900 px-3 py-1 rounded-full text-sm font-semibold">Documents</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Services Section -->
+    <section id="services" class="py-20 bg-white">
+        <div class="container mx-auto px-4 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl lg:text-5xl font-bold text-gray-900 mb-4">Services</h2>
+                <div class="w-24 h-1 bg-blue-900 mx-auto mb-6"></div>
+                <p class="text-gray-600 max-w-2xl mx-auto">
+                    Comprehensive solutions tailored to meet your digital and creative needs
+                </p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Service 1 -->
+                <div class="bg-gradient-to-br from-blue-50 to-white p-8 rounded-2xl shadow-lg hover-lift border-2 border-transparent hover:border-blue-900 transition">
+                    <div class="bg-blue-900 w-16 h-16 rounded-lg flex items-center justify-center mb-6">
+                        <i class="fas fa-pencil-ruler text-white text-2xl"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-gray-900 mb-4">Graphic Design</h3>
+                    <p class="text-gray-600 mb-6 leading-relaxed">
+                        Professional logo design, branding, social media graphics, flyers, posters, and all visual content creation.
+                    </p>
+                    <ul class="space-y-2 text-gray-600">
+                        <li class="flex items-center gap-2">
+                            <i class="fas fa-check text-blue-900"></i>
+                            Logo & Brand Identity
+                        </li>
+                        <li class="flex items-center gap-2">
+                            <i class="fas fa-check text-blue-900"></i>
+                            Print & Digital Media
+                        </li>
+                        <li class="flex items-center gap-2">
+                            <i class="fas fa-check text-blue-900"></i>
+                            Marketing Materials
+                        </li>
+                    </ul>
+                </div>
+                
+                <!-- Service 2 -->
+                <div class="bg-gradient-to-br from-purple-50 to-white p-8 rounded-2xl shadow-lg hover-lift border-2 border-transparent hover:border-blue-900 transition">
+                    <div class="bg-blue-900 w-16 h-16 rounded-lg flex items-center justify-center mb-6">
+                        <i class="fas fa-paint-brush text-white text-2xl"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-gray-900 mb-4">UI/UX Design</h3>
+                    <p class="text-gray-600 mb-6 leading-relaxed">
+                        User-centered design for websites and mobile apps with focus on aesthetics and functionality.
+                    </p>
+                    <ul class="space-y-2 text-gray-600">
+                        <li class="flex items-center gap-2">
+                            <i class="fas fa-check text-blue-900"></i>
+                            Website Design
+                        </li>
+                        <li class="flex items-center gap-2">
+                            <i class="fas fa-check text-blue-900"></i>
+                            Mobile App Design
+                        </li>
+                        <li class="flex items-center gap-2">
+                            <i class="fas fa-check text-blue-900"></i>
+                            Prototyping & Testing
+                        </li>
+                    </ul>
+                </div>
+                
+                <!-- Service 3 -->
+                <div class="bg-gradient-to-br from-green-50 to-white p-8 rounded-2xl shadow-lg hover-lift border-2 border-transparent hover:border-blue-900 transition">
+                    <div class="bg-blue-900 w-16 h-16 rounded-lg flex items-center justify-center mb-6">
+                        <i class="fas fa-headset text-white text-2xl"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-gray-900 mb-4">Tech Support & IT</h3>
+                    <p class="text-gray-600 mb-6 leading-relaxed">
+                        Complete technical support including computer repairs, software installation, and troubleshooting.
+                    </p>
+                    <ul class="space-y-2 text-gray-600">
+                        <li class="flex items-center gap-2">
+                            <i class="fas fa-check text-blue-900"></i>
+                            Computer Repairs
+                        </li>
+                        <li class="flex items-center gap-2">
+                            <i class="fas fa-check text-blue-900"></i>
+                            Software Solutions
+                        </li>
+                        <li class="flex items-center gap-2">
+                            <i class="fas fa-check text-blue-900"></i>
+                            System Optimization
+                        </li>
+                    </ul>
+                </div>
+                
+                <!-- Service 4 -->
+                <div class="bg-gradient-to-br from-yellow-50 to-white p-8 rounded-2xl shadow-lg hover-lift border-2 border-transparent hover:border-blue-900 transition">
+                    <div class="bg-blue-900 w-16 h-16 rounded-lg flex items-center justify-center mb-6">
+                        <i class="fas fa-keyboard text-white text-2xl"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-gray-900 mb-4">Copytyping</h3>
+                    <p class="text-gray-600 mb-6 leading-relaxed">
+                        Fast and accurate document typing, data entry, and professional formatting services.
+                    </p>
+                    <ul class="space-y-2 text-gray-600">
+                        <li class="flex items-center gap-2">
+                            <i class="fas fa-check text-blue-900"></i>
+                            Document Typing
+                        </li>
+                        <li class="flex items-center gap-2">
+                            <i class="fas fa-check text-blue-900"></i>
+                            Data Entry
+                        </li>
+                        <li class="flex items-center gap-2">
+                            <i class="fas fa-check text-blue-900"></i>
+                            Professional Formatting
+                        </li>
+                    </ul>
+                </div>
+                
+                <!-- Service 5 -->
+                <div class="bg-gradient-to-br from-red-50 to-white p-8 rounded-2xl shadow-lg hover-lift border-2 border-transparent hover:border-blue-900 transition">
+                    <div class="bg-blue-900 w-16 h-16 rounded-lg flex items-center justify-center mb-6">
+                        <i class="fas fa-chalkboard-teacher text-white text-2xl"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-gray-900 mb-4">Training Services</h3>
+                    <p class="text-gray-600 mb-6 leading-relaxed">
+                        Professional training in computer skills, software applications, and digital literacy.
+                    </p>
+                    <ul class="space-y-2 text-gray-600">
+                        <li class="flex items-center gap-2">
+                            <i class="fas fa-check text-blue-900"></i>
+                            Computer Basics
+                        </li>
+                        <li class="flex items-center gap-2">
+                            <i class="fas fa-check text-blue-900"></i>
+                            Software Training
+                        </li>
+                        <li class="flex items-center gap-2">
+                            <i class="fas fa-check text-blue-900"></i>
+                            Digital Skills
+                        </li>
+                    </ul>
+                </div>
+                
+                <!-- Service 6 -->
+                <div class="bg-gradient-to-br from-indigo-50 to-white p-8 rounded-2xl shadow-lg hover-lift border-2 border-transparent hover:border-blue-900 transition">
+                    <div class="bg-blue-900 w-16 h-16 rounded-lg flex items-center justify-center mb-6">
+                        <i class="fas fa-cogs text-white text-2xl"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-gray-900 mb-4">Digital Solutions</h3>
+                    <p class="text-gray-600 mb-6 leading-relaxed">
+                        Comprehensive digital services including web development, SEO, and digital marketing.
+                    </p>
+                    <ul class="space-y-2 text-gray-600">
+                        <li class="flex items-center gap-2">
+                            <i class="fas fa-check text-blue-900"></i>
+                            Web Development
+                        </li>
+                        <li class="flex items-center gap-2">
+                            <i class="fas fa-check text-blue-900"></i>
+                            SEO Optimization
+                        </li>
+                        <li class="flex items-center gap-2">
+                            <i class="fas fa-check text-blue-900"></i>
+                            Digital Marketing
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="py-20 bg-gray-50">
+        <div class="container mx-auto px-4 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl lg:text-5xl font-bold text-gray-900 mb-4">Client Testimonials</h2>
+                <div class="w-24 h-1 bg-blue-900 mx-auto mb-6"></div>
+                <p class="text-gray-600 max-w-2xl mx-auto">
+                    What clients say about working with me
+                </p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Testimonial 1 -->
+                <div class="bg-white p-8 rounded-2xl shadow-lg hover-lift">
+                    <div class="flex items-center gap-1 mb-4">
+                        <i class="fas fa-star text-yellow-500"></i>
+                        <i class="fas fa-star text-yellow-500"></i>
+                        <i class="fas fa-star text-yellow-500"></i>
+                        <i class="fas fa-star text-yellow-500"></i>
+                        <i class="fas fa-star text-yellow-500"></i>
+                    </div>
+                    <p class="text-gray-600 mb-6 leading-relaxed italic">
+                        "Philip delivered exceptional graphic design work for our brand. His creativity and attention to detail exceeded our expectations. Highly recommended!"
+                    </p>
+                    <div class="flex items-center gap-4">
+                        <div class="w-12 h-12 bg-blue-900 rounded-full flex items-center justify-center text-white font-bold">
+                            SA
+                        </div>
+                        <div>
+                            <p class="font-bold text-gray-900">Sarah Anderson</p>
+                            <p class="text-gray-600 text-sm">Marketing Director</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Testimonial 2 -->
+                <div class="bg-white p-8 rounded-2xl shadow-lg hover-lift">
+                    <div class="flex items-center gap-1 mb-4">
+                        <i class="fas fa-star text-yellow-500"></i>
+                        <i class="fas fa-star text-yellow-500"></i>
+                        <i class="fas fa-star text-yellow-500"></i>
+                        <i class="fas fa-star text-yellow-500"></i>
+                        <i class="fas fa-star text-yellow-500"></i>
+                    </div>
+                    <p class="text-gray-600 mb-6 leading-relaxed italic">
+                        "Outstanding tech support! Philip resolved our system issues quickly and professionally. His expertise saved us time and money."
+                    </p>
+                    <div class="flex items-center gap-4">
+                        <div class="w-12 h-12 bg-blue-900 rounded-full flex items-center justify-center text-white font-bold">
+                            JD
+                        </div>
+                        <div>
+                            <p class="font-bold text-gray-900">James Okonkwo</p>
+                            <p class="text-gray-600 text-sm">Business Owner</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Testimonial 3 -->
+                <div class="bg-white p-8 rounded-2xl shadow-lg hover-lift">
+                    <div class="flex items-center gap-1 mb-4">
+                        <i class="fas fa-star text-yellow-500"></i>
+                        <i class="fas fa-star text-yellow-500"></i>
+                        <i class="fas fa-star text-yellow-500"></i>
+                        <i class="fas fa-star text-yellow-500"></i>
+                        <i class="fas fa-star text-yellow-500"></i>
+                    </div>
+                    <p class="text-gray-600 mb-6 leading-relaxed italic">
+                        "The UI/UX design for our mobile app was fantastic. Philip understood our vision perfectly and created a beautiful, user-friendly interface."
+                    </p>
+                    <div class="flex items-center gap-4">
+                        <div class="w-12 h-12 bg-blue-900 rounded-full flex items-center justify-center text-white font-bold">
+                            EM
+                        </div>
+                        <div>
+                            <p class="font-bold text-gray-900">Emmanuel Musa</p>
+                            <p class="text-gray-600 text-sm">Startup Founder</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Testimonial 4 -->
+                <div class="bg-white p-8 rounded-2xl shadow-lg hover-lift">
+                    <div class="flex items-center gap-1 mb-4">
+                        <i class="fas fa-star text-yellow-500"></i>
+                        <i class="fas fa-star text-yellow-500"></i>
+                        <i class="fas fa-star text-yellow-500"></i>
+                        <i class="fas fa-star text-yellow-500"></i>
+                        <i class="fas fa-star text-yellow-500"></i>
+                    </div>
+                    <p class="text-gray-600 mb-6 leading-relaxed italic">
+                        "Professional copytyping services with incredible accuracy and speed. Philip helped us digitize all our documents efficiently."
+                    </p>
+                    <div class="flex items-center gap-4">
+                        <div class="w-12 h-12 bg-blue-900 rounded-full flex items-center justify-center text-white font-bold">
+                            RJ
+                        </div>
+                        <div>
+                            <p class="font-bold text-gray-900">Rachel Johnson</p>
+                            <p class="text-gray-600 text-sm">Office Manager</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Testimonial 5 -->
+                <div class="bg-white p-8 rounded-2xl shadow-lg hover-lift">
+                    <div class="flex items-center gap-1 mb-4">
+                        <i class="fas fa-star text-yellow-500"></i>
+                        <i class="fas fa-star text-yellow-500"></i>
+                        <i class="fas fa-star text-yellow-500"></i>
+                        <i class="fas fa-star text-yellow-500"></i>
+                        <i class="fas fa-star text-yellow-500"></i>
+                    </div>
+                    <p class="text-gray-600 mb-6 leading-relaxed italic">
+                        "Excellent training sessions! Philip made complex computer skills easy to understand. Our team is now much more productive."
+                    </p>
+                    <div class="flex items-center gap-4">
+                        <div class="w-12 h-12 bg-blue-900 rounded-full flex items-center justify-center text-white font-bold">
+                            DA
+                        </div>
+                        <div>
+                            <p class="font-bold text-gray-900">David Adamu</p>
+                            <p class="text-gray-600 text-sm">HR Manager</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Testimonial 6 -->
+                <div class="bg-white p-8 rounded-2xl shadow-lg hover-lift">
+                    <div class="flex items-center gap-1 mb-4">
+                        <i class="fas fa-star text-yellow-500"></i>
+                        <i class="fas fa-star text-yellow-500"></i>
+                        <i class="fas fa-star text-yellow-500"></i>
+                        <i class="fas fa-star text-yellow-500"></i>
+                        <i class="fas fa-star text-yellow-500"></i>
+                    </div>
+                    <p class="text-gray-600 mb-6 leading-relaxed italic">
+                        "A true professional! Philip's digital solutions transformed our online presence. We've seen significant growth since working with him."
+                    </p>
+                    <div class="flex items-center gap-4">
+                        <div class="w-12 h-12 bg-blue-900 rounded-full flex items-center justify-center text-white font-bold">
+                            GP
+                        </div>
+                        <div>
+                            <p class="font-bold text-gray-900">Grace Paul</p>
+                            <p class="text-gray-600 text-sm">E-commerce Owner</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 bg-white">
+        <div class="container mx-auto px-4 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl lg:text-5xl font-bold text-gray-900 mb-4">Get In Touch</h2>
+                <div class="w-24 h-1 bg-blue-900 mx-auto mb-6"></div>
+                <p class="text-gray-600 max-w-2xl mx-auto">
+                    Have a project in mind? Let's work together to bring your ideas to life
+                </p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 gap-12">
+                <!-- Contact Form -->
+                <div>
+                    <form id="contactForm" class="space-y-6">
+                        <div>
+                            <label class="block text-gray-700 font-semibold mb-2">Full Name *</label>
+                            <input type="text" id="contactName" required class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:border-blue-900 focus:ring-2 focus:ring-blue-900 focus:outline-none transition">
+                        </div>
+                        
+                        <div>
+                            <label class="block text-gray-700 font-semibold mb-2">Email Address *</label>
+                            <input type="email" id="contactEmail" required class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:border-blue-900 focus:ring-2 focus:ring-blue-900 focus:outline-none transition">
+                        </div>
+                        
+                        <div>
+                            <label class="block text-gray-700 font-semibold mb-2">Phone Number</label>
+                            <input type="tel" id="contactPhone" class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:border-blue-900 focus:ring-2 focus:ring-blue-900 focus:outline-none transition">
+                        </div>
+                        
+                        <div>
+                            <label class="block text-gray-700 font-semibold mb-2">Service Needed</label>
+                            <select id="contactService" class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:border-blue-900 focus:ring-2 focus:ring-blue-900 focus:outline-none transition">
+                                <option value="">Select a service</option>
+                                <option value="Graphic Design">Graphic Design</option>
+                                <option value="UI/UX Design">UI/UX Design</option>
+                                <option value="Tech Support">Tech Support & IT</option>
+                                <option value="Copytyping">Copytyping</option>
+                                <option value="Training">Training Services</option>
+                                <option value="Digital Solutions">Digital Solutions</option>
+                                <option value="Other">Other</option>
+                            </select>
+                        </div>
+                        
+                        <div>
+                            <label class="block text-gray-700 font-semibold mb-2">Message *</label>
+                            <textarea id="contactMessage" required rows="5" class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:border-blue-900 focus:ring-2 focus:ring-blue-900 focus:outline-none transition"></textarea>
+                        </div>
+                        
+                        <button type="submit" class="w-full bg-blue-900 text-white px-8 py-4 rounded-lg hover:bg-blue-800 transition btn-primary font-semibold text-lg">
+                            Send Message
+                        </button>
+                    </form>
+                </div>
+                
+                <!-- Contact Info -->
+                <div>
+                    <div class="bg-gradient-to-br from-blue-900 to-blue-700 p-8 rounded-2xl shadow-2xl text-white h-full">
+                        <h3 class="text-2xl font-bold mb-8">Contact Information</h3>
+                        
+                        <div class="space-y-6 mb-8">
+                            <div class="flex items-start gap-4">
+                                <div class="bg-white bg-opacity-20 p-3 rounded-lg">
+                                    <i class="fas fa-map-marker-alt text-2xl"></i>
+                                </div>
+                                <div>
+                                    <p class="font-semibold mb-1">Location</p>
+                                    <p class="text-blue-100">Plateau, Nigeria</p>
+                                </div>
+                            </div>
+                            
+                            <div class="flex items-start gap-4">
+                                <div class="bg-white bg-opacity-20 p-3 rounded-lg">
+                                    <i class="fas fa-envelope text-2xl"></i>
+                                </div>
+                                <div>
+                                    <p class="font-semibold mb-1">Email</p>
+                                    <a href="mailto:philipwisdombwehmasi1@gmail.com" class="text-blue-100 hover:text-white transition">
+                                        philipwisdombwehmasi1@gmail.com
+                                    </a>
+                                </div>
+                            </div>
+                            
+                            <div class="flex items-start gap-4">
+                                <div class="bg-white bg-opacity-20 p-3 rounded-lg">
+                                    <i class="fab fa-whatsapp text-2xl"></i>
+                                </div>
+                                <div>
+                                    <p class="font-semibold mb-1">WhatsApp</p>
+                                    <a href="https://wa.me/2349161654523" target="_blank" class="text-blue-100 hover:text-white transition">
+                                        +234 916 165 4523
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="border-t border-white border-opacity-20 pt-8">
+                            <p class="font-semibold mb-4">Connect With Me</p>
+                            <div class="flex gap-4">
+                                <a href="https://wa.me/2349161654523" target="_blank" class="bg-white bg-opacity-20 hover:bg-opacity-30 p-3 rounded-lg transition">
+                                    <i class="fab fa-whatsapp text-2xl"></i>
+                                </a>
+                                <a href="mailto:philipwisdombwehmasi1@gmail.com" class="bg-white bg-opacity-20 hover:bg-opacity-30 p-3 rounded-lg transition">
+                                    <i class="fas fa-envelope text-2xl"></i>
+                                </a>
+                                <a href="#" class="bg-white bg-opacity-20 hover:bg-opacity-30 p-3 rounded-lg transition">
+                                    <i class="fab fa-linkedin text-2xl"></i>
+                                </a>
+                                <a href="#" class="bg-white bg-opacity-20 hover:bg-opacity-30 p-3 rounded-lg transition">
+                                    <i class="fab fa-twitter text-2xl"></i>
+                                </a>
+                            </div>
+                        </div>
+                        
+                        <div class="mt-8 p-4 bg-white bg-opacity-10 rounded-lg">
+                            <p class="text-sm text-blue-100">
+                                <i class="fas fa-info-circle mr-2"></i>
+                                Available for freelance projects and long-term collaborations
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Admin Dashboard (Hidden by default) -->
+    <section id="admin" class="hidden min-h-screen bg-gray-100">
+        <div class="flex h-screen">
+            <!-- Sidebar -->
+            <div id="adminSidebar" class="admin-sidebar bg-blue-900 text-white w-64 fixed h-full z-40">
+                <div class="p-6">
+                    <h2 class="text-2xl font-bold mb-8">Admin Panel</h2>
+                    <nav class="space-y-2">
+                        <a href="#" class="admin-nav-link block px-4 py-3 rounded-lg bg-white bg-opacity-20 hover:bg-opacity-30 transition">
+                            <i class="fas fa-tachometer-alt mr-3"></i>Dashboard
+                        </a>
+                        <a href="#" class="admin-nav-link block px-4 py-3 rounded-lg hover:bg-white hover:bg-opacity-20 transition">
+                            <i class="fas fa-envelope mr-3"></i>Messages
+                        </a>
+                        <a href="#" class="admin-nav-link block px-4 py-3 rounded-lg hover:bg-white hover:bg-opacity-20 transition">
+                            <i class="fas fa-briefcase mr-3"></i>Portfolio
+                        </a>
+                        <a href="#" class="admin-nav-link block px-4 py-3 rounded-lg hover:bg-white hover:bg-opacity-20 transition">
+                            <i class="fas fa-cog mr-3"></i>Services
+                        </a>
+                        <a href="#" class="admin-nav-link block px-4 py-3 rounded-lg hover:bg-white hover:bg-opacity-20 transition">
+                            <i class="fas fa-comment mr-3"></i>Testimonials
+                        </a>
+                        <a href="#" id="adminLogout" class="admin-nav-link block px-4 py-3 rounded-lg hover:bg-white hover:bg-opacity-20 transition">
+                            <i class="fas fa-sign-out-alt mr-3"></i>Logout
+                        </a>
+                    </nav>
+                </div>
+            </div>
+            
+            <!-- Main Content -->
+            <div class="flex-1 ml-0 md:ml-64">
+                <!-- Top Bar -->
+                <div class="bg-white shadow-md p-4">
+                    <div class="flex justify-between items-center">
+                        <button id="toggleAdminSidebar" class="md:hidden text-gray-700">
+                            <i class="fas fa-bars text-2xl"></i>
+                        </button>
+                        <h3 class="text-xl font-bold text-gray-900">Dashboard</h3>
+                        <div class="flex items-center gap-4">
+                            <span class="text-gray-700">Philip Wisdom</span>
+                            <div class="w-10 h-10 bg-blue-900 rounded-full flex items-center justify-center text-white font-bold">
+                                PW
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Dashboard Content -->
+                <div class="p-6">
+                    <!-- Stats Cards -->
+                    <div class="grid md:grid-cols-4 gap-6 mb-8">
+                        <div class="bg-white p-6 rounded-xl shadow-lg">
+                            <div class="flex justify-between items-center mb-4">
+                                <div>
+                                    <p class="text-gray-600">Total Messages</p>
+                                    <p class="text-3xl font-bold text-gray-900" id="totalMessages">0</p>
+                                </div>
+                                <div class="bg-blue-100 p-4 rounded-lg">
+                                    <i class="fas fa-envelope text-blue-900 text-2xl"></i>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="bg-white p-6 rounded-xl shadow-lg">
+                            <div class="flex justify-between items-center mb-4">
+                                <div>
+                                    <p class="text-gray-600">Unread</p>
+                                    <p class="text-3xl font-bold text-gray-900" id="unreadMessages">0</p>
+                                </div>
+                                <div class="bg-yellow-100 p-4 rounded-lg">
+                                    <i class="fas fa-exclamation-circle text-yellow-600 text-2xl"></i>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="bg-white p-6 rounded-xl shadow-lg">
+                            <div class="flex justify-between items-center mb-4">
+                                <div>
+                                    <p class="text-gray-600">Projects</p>
+                                    <p class="text-3xl font-bold text-gray-900">6</p>
+                                </div>
+                                <div class="bg-green-100 p-4 rounded-lg">
+                                    <i class="fas fa-briefcase text-green-600 text-2xl"></i>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="bg-white p-6 rounded-xl shadow-lg">
+                            <div class="flex justify-between items-center mb-4">
+                                <div>
+                                    <p class="text-gray-600">Testimonials</p>
+                                    <p class="text-3xl font-bold text-gray-900">6</p>
+                                </div>
+                                <div class="bg-purple-100 p-4 rounded-lg">
+                                    <i class="fas fa-star text-purple-600 text-2xl"></i>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Messages Table -->
+                    <div class="bg-white rounded-xl shadow-lg overflow-hidden">
+                        <div class="p-6 border-b border-gray-200">
+                            <h3 class="text-xl font-bold text-gray-900">Recent Messages</h3>
+                        </div>
+                        <div class="overflow-x-auto">
+                            <table class="w-full">
+                                <thead>
+                                    <tr>
+                                        <th class="px-6 py-4 text-left">Name</th>
+                                        <th class="px-6 py-4 text-left">Email</th>
+                                        <th class="px-6 py-4 text-left">Service</th>
+                                        <th class="px-6 py-4 text-left">Date</th>
+                                        <th class="px-6 py-4 text-left">Status</th>
+                                        <th class="px-6 py-4 text-left">Actions</th>
+                                    </tr>
+                                </thead>
+                                <tbody id="messagesTableBody">
+                                    <tr>
+                                        <td colspan="6" class="px-6 py-8 text-center text-gray-500">
+                                            No messages yet
+                                        </td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Login Modal -->
+    <div id="loginModal" class="hidden fixed inset-0 bg-black bg-opacity-50 z-50 flex items-center justify-center p-4">
+        <div class="bg-white rounded-2xl shadow-2xl max-w-md w-full p-8">
+            <h2 class="text-3xl font-bold text-gray-900 mb-6">Admin Login</h2>
+            <form id="loginForm">
+                <div class="mb-4">
+                    <label class="block text-gray-700 font-semibold mb-2">Username</label>
+                    <input type="text" id="loginUsername" required class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:border-blue-900 focus:ring-2 focus:ring-blue-900 focus:outline-none">
+                </div>
+                <div class="mb-6">
+                    <label class="block text-gray-700 font-semibold mb-2">Password</label>
+                    <input type="password" id="loginPassword" required class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:border-blue-900 focus:ring-2 focus:ring-blue-900 focus:outline-none">
+                </div>
+                <button type="submit" class="w-full bg-blue-900 text-white px-8 py-3 rounded-lg hover:bg-blue-800 transition font-semibold">
+                    Login
+                </button>
+            </form>
+            <button id="closeLoginModal" class="mt-4 text-gray-600 hover:text-gray-900 w-full text-center">
+                Cancel
+            </button>
+        </div>
+    </div>
+    
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12">
+        <div class="container mx-auto px-4 lg:px-8">
+            <div class="grid md:grid-cols-4 gap-8 mb-8">
+                <div>
+                    <h3 class="text-2xl font-bold mb-4 gradient-text">PWB</h3>
+                    <p class="text-gray-400 mb-4">
+                        Multi-skilled professional delivering excellence in design, tech support, and digital solutions.
+                    </p>
+                    <button onclick="showLogin()" class="text-gray-500 hover:text-gray-400 text-sm">Admin</button>
+                </div>
+                
+                <div>
+                    <h4 class="text-lg font-bold mb-4">Quick Links</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#home" class="text-gray-400 hover:text-white transition">Home</a></li>
+                        <li><a href="#about" class="text-gray-400 hover:text-white transition">About</a></li>
+                        <li><a href="#portfolio" class="text-gray-400 hover:text-white transition">Portfolio</a></li>
+                        <li><a href="#services" class="text-gray-400 hover:text-white transition">Services</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="text-lg font-bold mb-4">Services</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#services" class="text-gray-400 hover:text-white transition">Graphic Design</a></li>
+                        <li><a href="#services" class="text-gray-400 hover:text-white transition">UI/UX Design</a></li>
+                        <li><a href="#services" class="text-gray-400 hover:text-white transition">Tech Support</a></li>
+                        <li><a href="#services" class="text-gray-400 hover:text-white transition">Copytyping</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="text-lg font-bold mb-4">Contact</h4>
+                    <ul class="space-y-2 text-gray-400">
+                        <li class="flex items-center gap-2">
+                            <i class="fas fa-map-marker-alt"></i>
+                            Plateau, Nigeria
+                        </li>
+                        <li class="flex items-center gap-2">
+                            <i class="fas fa-envelope"></i>
+                            <a href="mailto:philipwisdombwehmasi1@gmail.com" class="hover:text-white transition">
+                                Email Me
+                            </a>
+                        </li>
+                        <li class="flex items-center gap-2">
+                            <i class="fab fa-whatsapp"></i>
+                            <a href="https://wa.me/2349161654523" target="_blank" class="hover:text-white transition">
+                                WhatsApp
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-800 pt-8 text-center">
+                <p class="text-gray-400">
+                    &copy; 2024 Philip Wisdom Bwehmasi. All rights reserved.
+                </p>
+            </div>
+        </div>
+    </footer>
+    
+    <!-- Toast Notification -->
+    <div id="toast" class="toast">
+        <i class="fas fa-check-circle text-2xl"></i>
+        <div>
+            <p class="font-semibold" id="toastTitle">Success</p>
+            <p class="text-sm text-gray-600" id="toastMessage">Message sent successfully!</p>
+        </div>
+    </div>
+    
+    <script>
+        // Mobile Menu Toggle
+        const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+        const mobileMenu = document.getElementById('mobileMenu');
+        const closeMobileMenu = document.getElementById('closeMobileMenu');
+        const mobileNavLinks = document.querySelectorAll('.mobile-nav-link');
+        
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.add('active');
+        });
+        
+        closeMobileMenu.addEventListener('click', () => {
+            mobileMenu.classList.remove('active');
+        });
+        
+        mobileNavLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.remove('active');
+            });
+        });
+        
+        // Skill Bar Animation
+        const observerOptions = {
+            threshold: 0.5
+        };
+        
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    const progressBars = entry.target.querySelectorAll('.skill-progress');
+                    progressBars.forEach(bar => {
+                        const progress = bar.getAttribute('data-progress');
+                        bar.style.width = progress + '%';
+                    });
+                }
+            });
+        }, observerOptions);
+        
+        const aboutSection = document.getElementById('about');
+        if (aboutSection) {
+            observer.observe(aboutSection);
+        }
+        
+        // Portfolio Filter
+        const filterBtns = document.querySelectorAll('.filter-btn');
+        const portfolioItems = document.querySelectorAll('.portfolio-item');
+        
+        filterBtns.forEach(btn => {
+            btn.addEventListener('click', () => {
+                const filter = btn.getAttribute('data-filter');
+                
+                // Update active button
+                filterBtns.forEach(b => b.classList.remove('active', 'bg-blue-900', 'text-white'));
+                btn.classList.add('active', 'bg-blue-900', 'text-white');
+                
+                // Filter items
+                portfolioItems.forEach(item => {
+                    const category = item.getAttribute('data-category');
+                    if (filter === 'all' || category === filter) {
+                        item.style.display = 'block';
+                        setTimeout(() => {
+                            item.style.opacity = '1';
+                            item.style.transform = 'scale(1)';
+                        }, 10);
+                    } else {
+                        item.style.opacity = '0';
+                        item.style.transform = 'scale(0.8)';
+                        setTimeout(() => {
+                            item.style.display = 'none';
+                        }, 300);
+                    }
+                });
+            });
+        });
+        
+        // Contact Form Submission
+        const contactForm = document.getElementById('contactForm');
+        
+        contactForm.addEventListener('submit', (e) => {
+            e.preventDefault();
+            
+            const formData = {
+                name: document.getElementById('contactName').value,
+                email: document.getElementById('contactEmail').value,
+                phone: document.getElementById('contactPhone').value,
+                service: document.getElementById('contactService').value,
+                message: document.getElementById('contactMessage').value,
+                date: new Date().toISOString(),
+                status: 'unread'
+            };
+            
+            // Save to localStorage (simulating backend)
+            let messages = JSON.parse(localStorage.getItem('messages') || '[]');
+            messages.push(formData);
+            localStorage.setItem('messages', JSON.stringify(messages));
+            
+            // Show success toast
+            showToast('Success', 'Message sent successfully! I will get back to you soon.', 'success');
+            
+            // Simulate notification (in production, this would trigger email/WhatsApp)
+            console.log('📧 Notification sent to: philipwisdombwehmasi1@gmail.com');
+            console.log('📱 WhatsApp notification: +2349161654523');
+            console.log('Message details:', formData);
+            
+            // Reset form
+            contactForm.reset();
+        });
+        
+        // Toast Notification
+        function showToast(title, message, type = 'success') {
+            const toast = document.getElementById('toast');
+            const toastTitle = document.getElementById('toastTitle');
+            const toastMessage = document.getElementById('toastMessage');
+            
+            toastTitle.textContent = title;
+            toastMessage.textContent = message;
+            
+            toast.className = `toast ${type}`;
+            toast.classList.add('show');
+            
+            setTimeout(() => {
+                toast.classList.remove('show');
+            }, 5000);
+        }
+        
+        // Admin Login
+        const loginModal = document.getElementById('loginModal');
+        const loginForm = document.getElementById('loginForm');
+        const closeLoginModal = document.getElementById('closeLoginModal');
+        
+        function showLogin() {
+            loginModal.classList.remove('hidden');
+        }
+        
+        closeLoginModal.addEventListener('click', () => {
+            loginModal.classList.add('hidden');
+        });
+        
+        loginForm.addEventListener('submit', (e) => {
+            e.preventDefault();
+            
+            const username = document.getElementById('loginUsername').value;
+            const password = document.getElementById('loginPassword').value;
+            
+            // Simple authentication (in production, use proper backend auth)
+            if (username === 'admin' && password === 'admin123') {
+                localStorage.setItem('adminLoggedIn', 'true');
+                loginModal.classList.add('hidden');
+                showAdminDashboard();
+                showToast('Success', 'Logged in successfully!', 'success');
+            } else {
+                showToast('Error', 'Invalid credentials!', 'error');
+            }
+        });
+        
+        // Show Admin Dashboard
+        function showAdminDashboard() {
+            // Hide all sections
+            document.querySelectorAll('section').forEach(section => {
+                if (section.id !== 'admin') {
+                    section.style.display = 'none';
+                }
+            });
+            
+            // Show admin section
+            document.getElementById('admin').classList.remove('hidden');
+            document.querySelector('nav').style.display = 'none';
+            document.querySelector('footer').style.display = 'none';
+            
+            // Load messages
+            loadMessages();
+        }
+        
+        // Load Messages in Admin Dashboard
+        function loadMessages() {
+            const messages = JSON.parse(localStorage.getItem('messages') || '[]');
+            const tbody = document.getElementById('messagesTableBody');
+            
+            // Update stats
+            document.getElementById('totalMessages').textContent = messages.length;
+            const unread = messages.filter(m => m.status === 'unread').length;
+            document.getElementById('unreadMessages').textContent = unread;
+            
+            if (messages.length === 0) {
+                tbody.innerHTML = '<tr><td colspan="6" class="px-6 py-8 text-center text-gray-500">No messages yet</td></tr>';
+                return;
+            }
+            
+            tbody.innerHTML = messages.map((msg, index) => `
+                <tr class="border-b border-gray-200">
+                    <td class="px-6 py-4">${msg.name}</td>
+                    <td class="px-6 py-4">${msg.email}</td>
+                    <td class="px-6 py-4">${msg.service || 'N/A'}</td>
+                    <td class="px-6 py-4">${new Date(msg.date).toLocaleDateString()}</td>
+                    <td class="px-6 py-4">
+                        <span class="px-3 py-1 rounded-full text-xs font-semibold ${msg.status === 'unread' ? 'bg-yellow-100 text-yellow-800' : 'bg-green-100 text-green-800'}">
+                            ${msg.status}
+                        </span>
+                    </td>
+                    <td class="px-6 py-4">
+                        <button onclick="viewMessage(${index})" class="text-blue-900 hover:text-blue-700 mr-3">
+                            <i class="fas fa-eye"></i>
+                        </button>
+                        <button onclick="markAsRead(${index})" class="text-green-600 hover:text-green-500 mr-3">
+                            <i class="fas fa-check"></i>
+                        </button>
+                        <button onclick="deleteMessage(${index})" class="text-red-600 hover:text-red-500">
+                            <i class="fas fa-trash"></i>
+                        </button>
+                    </td>
+                </tr>
+            `).join('');
+        }
+        
+        // View Message
+        function viewMessage(index) {
+            const messages = JSON.parse(localStorage.getItem('messages') || '[]');
+            const msg = messages[index];
+            
+            alert(`
+Name: ${msg.name}
+Email: ${msg.email}
+Phone: ${msg.phone || 'N/A'}
+Service: ${msg.service || 'N/A'}
+Date: ${new Date(msg.date).toLocaleString()}
+
+Message:
+${msg.message}
+            `);
+        }
+        
+        // Mark as Read
+        function markAsRead(index) {
+            const messages = JSON.parse(localStorage.getItem('messages') || '[]');
+            messages[index].status = 'read';
+            localStorage.setItem('messages', JSON.stringify(messages));
+            loadMessages();
+            showToast('Success', 'Message marked as read', 'success');
+        }
+        
+        // Delete Message
+        function deleteMessage(index) {
+            if (confirm('Are you sure you want to delete this message?')) {
+                const messages = JSON.parse(localStorage.getItem('messages') || '[]');
+                messages.splice(index, 1);
+                localStorage.setItem('messages', JSON.stringify(messages));
+                loadMessages();
+                showToast('Success', 'Message deleted', 'success');
+            }
+        }
+        
+        // Admin Logout
+        document.getElementById('adminLogout').addEventListener('click', (e) => {
+            e.preventDefault();
+            localStorage.removeItem('adminLoggedIn');
+            location.reload();
+        });
+        
+        // Toggle Admin Sidebar (Mobile)
+        document.getElementById('toggleAdminSidebar').addEventListener('click', () => {
+            document.getElementById('adminSidebar').classList.toggle('active');
+        });
+        
+        // Check if admin is logged in on page load
+        if (localStorage.getItem('adminLoggedIn') === 'true') {
+            showAdminDashboard();
+        }
+        
+        // Smooth scroll for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+        
+        // Lazy load images
+        document.addEventListener('DOMContentLoaded', () => {
+            const lazyImages = document.querySelectorAll('img[loading="lazy"]');
+            
+            if ('IntersectionObserver' in window) {
+                const imageObserver = new IntersectionObserver((entries, observer) => {
+                    entries.forEach(entry => {
+                        if (entry.isIntersecting) {
+                            const img = entry.target;
+                            img.classList.add('loaded');
+                            observer.unobserve(img);
+                        }
+                    });
+                });
+                
+                lazyImages.forEach(img => imageObserver.observe(img));
+            }
+        });
+        
+        // Active navigation link highlight
+        window.addEventListener('scroll', () => {
+            const sections = document.querySelectorAll('section[id]');
+            const navLinks = document.querySelectorAll('.nav-link');
+            
+            let current = '';
+            sections.forEach(section => {
+                const sectionTop = section.offsetTop;
+                const sectionHeight = section.clientHeight;
+                if (scrollY >= sectionTop - 100) {
+                    current = section.getAttribute('id');
+                }
+            });
+            
+            navLinks.forEach(link => {
+                link.classList.remove('text-blue-900', 'font-bold');
+                if (link.getAttribute('href').substring(1) === current) {
+                    link.classList.add('text-blue-900', 'font-bold');
+                }
+            });
+        });
+    </script>
+</body>
+</html>
